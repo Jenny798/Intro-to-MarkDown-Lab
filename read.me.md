@@ -1,5 +1,6 @@
 # How to Build the Perfect Sandwich
 ![Computer with code](https://tse4.mm.bing.net/th/id/OIP._3u8YYHliRtQ4CcgTBBw2QHaEK?pid=Api&h=220&P=0)
+
 Making a delicious sandwich is both an art and a science. This guide will walk you through building a perfect sandwich step by step.
 
 ---
@@ -39,4 +40,5 @@ Follow these steps for the perfect sandwich:
 7. Top with the second slice of bread.
 8. Cut sandwich diagonally or in halves.
 ```
+
 For more information on how to build a perfect sandwich, check out [Chef's Resource](https://www.chefsresource.com/how-to-prepare-a-sandwich-step-by-step/)
